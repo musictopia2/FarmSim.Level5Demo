@@ -1,0 +1,23 @@
+﻿namespace FamSimDataAccessLibrary.Progression;
+public class AnimalProgressionPlanDatabase() : ListDataAccess<AnimalProgressionPlanDocument>
+    (DatabaseName, CollectionName, mm1.DatabasePath),
+    ISqlDocumentConfiguration, IAnimalProgressionPlanProvider,
+    IDocumentImporter<AnimalProgressionPlanDocument>
+{
+    public static string DatabaseName => mm1.DatabaseName;
+    public static string CollectionName => "AnimalProgressionPlan";
+    public async Task<AnimalProgressionPlanDocument> GetPlanAsync(FarmKey farm)
+    {
+        var list = await GetDocumentsAsync();
+        return list.GetSingleDocument(farm);
+    }
+    async Task<BasicList<ItemUnlockRule>> IAnimalProgressionPlanProvider.GetPlanAsync(FarmKey farm)
+    {
+        var list = await GetDocumentsAsync();
+        return list.GetSingleDocument(farm).UnlockRules;
+    }
+    Task IDocumentImporter<AnimalProgressionPlanDocument>.ImportAsync(BasicList<AnimalProgressionPlanDocument> documents)
+    {
+        return UpsertRecordsAsync(documents);
+    }
+}

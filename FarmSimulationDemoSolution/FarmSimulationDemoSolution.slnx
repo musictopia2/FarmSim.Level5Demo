@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FamSimDataAccessLibrary/FamSimDataAccessLibrary.csproj" />
+  <Project Path="FarmSimSeedDatabase/FarmSimSeedDatabase.csproj" />
+  <Project Path="FarmSimServicesLibrary/FarmSimServicesLibrary.csproj" Id="506091f9-f199-4f64-8732-467da15dc58e" />
+  <Project Path="FarmSimWebApp/FarmSimWebApp.csproj" Id="e58391bd-9371-4c41-a277-8a3dbe305062" />
+</Solution>

@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
+  </PropertyGroup>
+	
+  <ItemGroup>
+	  <PackageReference Include="BasicBlazorLibrary" Version="10.0.177" />
+    <PackageReference Include="Musictopia.FarmSim.Blazor" Version="10.0.10" />
+    <PackageReference Include="Musictopia.FarmSim.Images.Country" Version="10.0.10" />
+    <PackageReference Include="Musictopia.FarmSim.Images.Standard" Version="10.0.12" />
+    <PackageReference Include="Musictopia.FarmSim.Images.Tropical" Version="10.0.11" />
+    <PackageReference Include="Musictopia.FarmSim.Runtime.Hosted" Version="10.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FamSimDataAccessLibrary\FamSimDataAccessLibrary.csproj" />
+    <ProjectReference Include="..\FarmSimSeedDatabase\FarmSimSeedDatabase.csproj" />
+    <ProjectReference Include="..\FarmSimServicesLibrary\FarmSimServicesLibrary.csproj" />
+  </ItemGroup>
+
+</Project>

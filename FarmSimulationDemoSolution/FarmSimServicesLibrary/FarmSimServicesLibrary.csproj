@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Musictopia.FarmSim.Content.Country" Version="10.0.1" />
+		<PackageReference Include="Musictopia.FarmSim.Content.Tropical" Version="10.0.1" />
+		<PackageReference Include="Musictopia.FarmSim.Runtime" Version="10.0.1" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\FamSimDataAccessLibrary\FamSimDataAccessLibrary.csproj" />
+	</ItemGroup>
+</Project>
