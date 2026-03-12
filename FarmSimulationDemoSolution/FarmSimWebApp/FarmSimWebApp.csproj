@@ -8,7 +8,7 @@
   </PropertyGroup>
 	
   <ItemGroup>
-	  <PackageReference Include="BasicBlazorLibrary" Version="10.0.177" />
+	  <PackageReference Include="BasicBlazorLibrary" Version="10.0.178" />
     <PackageReference Include="Musictopia.FarmSim.Blazor" Version="10.0.10" />
     <PackageReference Include="Musictopia.FarmSim.Images.Country" Version="10.0.10" />
     <PackageReference Include="Musictopia.FarmSim.Images.Standard" Version="10.0.12" />

@@ -7,9 +7,9 @@
   </PropertyGroup>
 <ItemGroup>
 		<PackageReference Include="AdoNetHelpersLibrary" Version="10.0.16" />
-		<PackageReference Include="CommonBasicLibraries" Version="10.0.21" />
+		<PackageReference Include="CommonBasicLibraries" Version="10.0.32" />
 		<PackageReference Include="DocumentDbLibrary" Version="10.0.15" />
-		<PackageReference Include="Musictopia.FarmSim.Domain" Version="10.0.2" />
+		<PackageReference Include="Musictopia.FarmSim.Domain" Version="10.0.5" />
 		<PackageReference Include="SQLiteHelperLibraries" Version="10.0.11" />
 	</ItemGroup>
 </Project>
